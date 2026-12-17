@@ -1,4 +1,4 @@
-"""Cron Job Confessions entry, first draft after team review.
+"""Cron Job Confessions entry, revised after team review.
 
 The excuse has to confess the exact mix-up (monthly versus every
 minute) and still sound proud of the one thing that went right:
