@@ -14,6 +14,7 @@ CONFESSION = (
 
 
 def main() -> None:
+    assert "\n" not in CONFESSION, "confession must stay one line"
     assert len(CONFESSION) <= 140, len(CONFESSION)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
